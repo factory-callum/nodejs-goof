@@ -55,7 +55,8 @@
   },
   "overrides": {
     "mongoose": {
-      "bson": "1.1.4"
+      "bson": "1.1.4",
+      "async": "2.6.4"
     },
     "mongodb-core": {
       "bson": "1.1.4"
