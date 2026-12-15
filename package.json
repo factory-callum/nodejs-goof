@@ -59,6 +59,12 @@
     },
     "mongodb-core": {
       "bson": "1.1.4"
+    },
+    "st": {
+      "mime": "1.4.1"
+    },
+    "send": {
+      "mime": "1.4.1"
     }
   },
   "license": "Apache-2.0"
