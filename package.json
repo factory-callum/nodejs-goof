@@ -59,6 +59,9 @@
     },
     "mongodb-core": {
       "bson": "1.1.4"
+    },
+    "snyk": {
+      "snyk-php-plugin": "1.10.0"
     }
   },
   "license": "Apache-2.0"
